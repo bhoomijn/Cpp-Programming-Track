@@ -9,6 +9,7 @@ A growing collection of well-structured C++ programs, coding exercises, and Hack
 
 ## Overview
 
+
 This repository is built for consistent practice in C++ programming. It contains beginner-friendly exercises, core concept implementations, and problem-solving examples across major topics in C++ and competitive coding.
 
 The purpose of this repository is to:
